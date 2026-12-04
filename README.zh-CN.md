@@ -135,23 +135,23 @@ MCP 单独说明：它是让 Agent 以结构化方式访问数据、工具和外
 按最近 7 天 GitHub Stars 净增量排序，仅统计已收录项目。
 
 <!-- BEGIN:recent-updates -->
-_2026-11-25 → 2026-12-02_
+_2026-11-27 → 2026-12-04_
 
-1. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) <sub>+6.0k ★ · ★ 215.3k</sub>
-2. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) <sub>+5.4k ★ · ★ 77.8k</sub>
-3. [mattpocock/skills](https://github.com/mattpocock/skills) <sub>+5.4k ★ · ★ 337.9k</sub>
-4. [obra/superpowers](https://github.com/obra/superpowers) <sub>+5.2k ★ · ★ 331.4k</sub>
-5. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) <sub>+4.9k ★ · ★ 79.5k</sub>
-6. [affaan-m/ECC](https://github.com/affaan-m/ECC) <sub>+4.9k ★ · ★ 315.3k</sub>
-7. [jub0t/Concat](https://github.com/jub0t/Concat) <sub>+4.1k ★ · ★ 24.2k</sub>
-8. [anthropics/skills](https://github.com/anthropics/skills) <sub>+3.4k ★ · ★ 203.6k</sub>
-9. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) <sub>+3.4k ★ · ★ 124.7k</sub>
-10. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) <sub>+3.4k ★ · ★ 290.2k</sub>
-11. [tt-a1i/archify](https://github.com/tt-a1i/archify) <sub>+2.8k ★ · ★ 102.5k</sub>
-12. [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) <sub>+2.6k ★ · ★ 172.8k</sub>
-13. [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) <sub>+2.5k ★ · ★ 238.1k</sub>
-14. [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) <sub>+2.1k ★ · ★ 55.8k</sub>
-15. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) <sub>+2.1k ★ · ★ 116.7k</sub>
+1. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) <sub>+5.1k ★ · ★ 216.3k</sub>
+2. [mattpocock/skills](https://github.com/mattpocock/skills) <sub>+4.8k ★ · ★ 338.6k</sub>
+3. [affaan-m/ECC](https://github.com/affaan-m/ECC) <sub>+4.5k ★ · ★ 316.0k</sub>
+4. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) <sub>+4.5k ★ · ★ 78.6k</sub>
+5. [obra/superpowers](https://github.com/obra/superpowers) <sub>+4.5k ★ · ★ 332.3k</sub>
+6. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) <sub>+4.2k ★ · ★ 80.3k</sub>
+7. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) <sub>+3.4k ★ · ★ 158.2k</sub>
+8. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) <sub>+3.1k ★ · ★ 125.2k</sub>
+9. [anthropics/skills](https://github.com/anthropics/skills) <sub>+2.8k ★ · ★ 204.1k</sub>
+10. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) <sub>+2.8k ★ · ★ 290.6k</sub>
+11. [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) <sub>+2.5k ★ · ★ 173.0k</sub>
+12. [jub0t/Concat](https://github.com/jub0t/Concat) <sub>+2.4k ★ · ★ 24.4k</sub>
+13. [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) <sub>+2.3k ★ · ★ 238.3k</sub>
+14. [tt-a1i/archify](https://github.com/tt-a1i/archify) <sub>+2.2k ★ · ★ 103.0k</sub>
+15. [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) <sub>+2.0k ★ · ★ 56.1k</sub>
 <!-- END:recent-updates -->
 
 ## Contents 目录
@@ -179,26 +179,26 @@ _2026-11-25 → 2026-12-02_
 ### Agents
 
 
-- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 探索自主任务分解、工具使用和 Agent 运行的开源项目。 <sub>更新 2026-12-02 · ★ 188.3k · NOASSERTION</sub>
-- [OpenClaw](https://github.com/openclaw/openclaw) - 自托管个人助理、频道、Skills、记忆和工具编排运行时。 <sub>更新 2026-12-02 · ★ 395.6k · MIT</sub>
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) - 支持记忆、工具、浏览器和长期任务的个人 Agent。 <sub>更新 2026-12-02 · ★ 267.8k · MIT</sub>
-- [LibreChat](https://github.com/LibreChat-AI/LibreChat) - 支持多模型、Agent、MCP 和自托管部署的对话应用。 <sub>更新 2026-12-02 · ★ 47.8k · MIT</sub>
-- [nanobot](https://github.com/HKUDS/nanobot) - 轻量、可本地运行的个人 AI Agent。 <sub>更新 2026-12-02 · ★ 50.5k · MIT</sub>
-- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - 可自托管的个人 AI 助手项目。 <sub>更新 2026-12-02 · ★ 38.4k · Apache-2.0</sub>
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - 探索自主任务分解、工具使用和 Agent 运行的开源项目。 <sub>更新 2026-12-04 · ★ 188.3k · NOASSERTION</sub>
+- [OpenClaw](https://github.com/openclaw/openclaw) - 自托管个人助理、频道、Skills、记忆和工具编排运行时。 <sub>更新 2026-12-04 · ★ 395.6k · MIT</sub>
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) - 支持记忆、工具、浏览器和长期任务的个人 Agent。 <sub>更新 2026-12-04 · ★ 268.1k · MIT</sub>
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) - 支持多模型、Agent、MCP 和自托管部署的对话应用。 <sub>更新 2026-12-04 · ★ 47.8k · MIT</sub>
+- [nanobot](https://github.com/HKUDS/nanobot) - 轻量、可本地运行的个人 AI Agent。 <sub>更新 2026-12-03 · ★ 50.5k · MIT</sub>
+- [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - 可自托管的个人 AI 助手项目。 <sub>更新 2026-12-04 · ★ 38.5k · Apache-2.0</sub>
 - [Khoj](https://github.com/khoj-ai/khoj) - 结合个人知识库、研究和自动化能力的 AI Agent。 <sub>更新 2026-08-02 · ★ 38.3k · AGPL-3.0</sub>
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - 本地优先的文档、RAG、Agent 和工作区应用。 <sub>更新 2026-11-24 · ★ 68.9k · MIT</sub>
-- [Agent Zero](https://github.com/agent0ai/agent-zero) - 支持工具、子 Agent 和本地运行的可扩展个人 AI Agent。 <sub>更新 2026-12-02 · ★ 20.0k · NOASSERTION</sub>
-- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - 通过自然语言执行代码、调用工具和完成计算机任务的 Agent。 <sub>更新 2026-12-02 · ★ 69.0k · Apache-2.0</sub>
-- [openfilm](https://github.com/openfilm/openfilm) - 开源 AI 视频 Agent，可将 Coding Agent 转变为视频制作 Agent，并提供编辑器调整生成内容。 <sub>更新 2026-12-02 · ★ 10.2k · MIT</sub>
+- [Agent Zero](https://github.com/agent0ai/agent-zero) - 支持工具、子 Agent 和本地运行的可扩展个人 AI Agent。 <sub>更新 2026-12-03 · ★ 20.0k · NOASSERTION</sub>
+- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - 通过自然语言执行代码、调用工具和完成计算机任务的 Agent。 <sub>更新 2026-12-04 · ★ 69.0k · Apache-2.0</sub>
+- [openfilm](https://github.com/openfilm/openfilm) - 开源 AI 视频 Agent，可将 Coding Agent 转变为视频制作 Agent，并提供编辑器调整生成内容。 <sub>更新 2026-12-03 · ★ 10.3k · MIT</sub>
 ### Browser agents and web automation
 
-- [Browser Use](https://github.com/browser-use/browser-use) - 让 Agent 通过浏览器完成网页操作和任务执行。 <sub>更新 2026-12-02 · ★ 122.6k · MIT</sub>
-- [Skyvern](https://github.com/Skyvern-AI/skyvern) - 基于视觉和 LLM 的浏览器自动化平台。 <sub>更新 2026-12-02 · ★ 23.6k · AGPL-3.0</sub>
-- [agent-browser](https://github.com/vercel-labs/agent-browser) - 提供 CLI 和浏览器控制能力的 Agent 自动化工具。 <sub>更新 2026-12-02 · ★ 55.2k · Apache-2.0</sub>
+- [Browser Use](https://github.com/browser-use/browser-use) - 让 Agent 通过浏览器完成网页操作和任务执行。 <sub>更新 2026-12-04 · ★ 122.7k · MIT</sub>
+- [Skyvern](https://github.com/Skyvern-AI/skyvern) - 基于视觉和 LLM 的浏览器自动化平台。 <sub>更新 2026-12-03 · ★ 23.6k · AGPL-3.0</sub>
+- [agent-browser](https://github.com/vercel-labs/agent-browser) - 提供 CLI 和浏览器控制能力的 Agent 自动化工具。 <sub>更新 2026-12-03 · ★ 55.4k · Apache-2.0</sub>
 - [UI-TARS desktop](https://github.com/bytedance/UI-TARS-desktop) - 面向桌面交互的多模态 Agent 应用。 <sub>更新 2026-10-09 · ★ 39.6k · Apache-2.0 · 已归档</sub>
 ### Agent project collections
 
-- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - 可运行的 AI Agent、Agent Skills、RAG 和 LLM 应用集合。 <sub>更新 2026-12-02 · ★ 146.6k · Apache-2.0</sub>
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - 可运行的 AI Agent、Agent Skills、RAG 和 LLM 应用集合。 <sub>更新 2026-12-02 · ★ 146.8k · Apache-2.0</sub>
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - AI Agent 项目、框架和应用发现入口。 <sub>更新 2026-08-21 · ★ 31.2k · NOASSERTION</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
@@ -209,35 +209,35 @@ _2026-11-25 → 2026-12-02_
 
 ### Skills catalogs
 
-- [Anthropic Skills](https://github.com/anthropics/skills) - Claude Skills 的官方参考集合，包含文档、表格、演示文稿等技能。 <sub>更新 2026-12-01 · ★ 203.6k</sub>
+- [Anthropic Skills](https://github.com/anthropics/skills) - Claude Skills 的官方参考集合，包含文档、表格、演示文稿等技能。 <sub>更新 2026-12-03 · ★ 204.1k</sub>
 - [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) - Claude Skills 和相关资源的精选目录。 <sub>更新 2026-09-18 · ★ 80.9k</sub>
-- [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - 跨 Agent 客户端的 Skills 发现与参考入口。 <sub>更新 2026-11-29 · ★ 37.7k · MIT</sub>
+- [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - 跨 Agent 客户端的 Skills 发现与参考入口。 <sub>更新 2026-11-29 · ★ 37.8k · MIT</sub>
 - [Awesome Skills](https://github.com/vivy-yi/awesome-skills) - 跨领域 Agent Skills 聚合列表。 <sub>更新 2026-06-07 · ★ <1k · MIT</sub>
 - [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) - OpenClaw Skills 的精选目录。 <sub>更新 2026-11-29 · ★ 54.1k · MIT</sub>
-- [Claude Code Official Plugins](https://github.com/anthropics/claude-plugins-official) - Claude Code 官方插件目录，包含可复用的 Agent 能力。 <sub>更新 2026-12-02 · ★ 49.0k · Apache-2.0</sub>
+- [Claude Code Official Plugins](https://github.com/anthropics/claude-plugins-official) - Claude Code 官方插件目录，包含可复用的 Agent 能力。 <sub>更新 2026-12-03 · ★ 49.1k · Apache-2.0</sub>
 
 ### Skills packages and domain capabilities
 
-- [Superpowers](https://github.com/obra/superpowers) - 面向软件开发 Agent 的技能框架和工程工作流。 <sub>更新 2026-11-28 · ★ 331.4k · MIT</sub>
-- [Agent Skills](https://github.com/addyosmani/agent-skills) - 面向编码 Agent 的工程技能和命令工作流。 <sub>更新 2026-11-24 · ★ 122.1k · MIT</sub>
+- [Superpowers](https://github.com/obra/superpowers) - 面向软件开发 Agent 的技能框架和工程工作流。 <sub>更新 2026-11-28 · ★ 332.3k · MIT</sub>
+- [Agent Skills](https://github.com/addyosmani/agent-skills) - 面向编码 Agent 的工程技能和命令工作流。 <sub>更新 2026-12-03 · ★ 122.5k · MIT</sub>
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel 生态相关的 Agent Skills 集合。 <sub>更新 2026-11-20 · ★ 35.4k</sub>
-- [NVIDIA Skills](https://github.com/NVIDIA/skills) - 面向 Physical AI、CUDA、仿真和 RAG 等场景的技能集合。 <sub>更新 2026-12-02 · ★ 4.3k · Apache-2.0</sub>
-- [.NET Agent Skills](https://github.com/dotnet/skills) - .NET、AI、RAG、Agent 和 MCP 开发技能。 <sub>更新 2026-12-02 · ★ 6.4k · MIT</sub>
+- [NVIDIA Skills](https://github.com/NVIDIA/skills) - 面向 Physical AI、CUDA、仿真和 RAG 等场景的技能集合。 <sub>更新 2026-12-03 · ★ 4.3k · Apache-2.0</sub>
+- [.NET Agent Skills](https://github.com/dotnet/skills) - .NET、AI、RAG、Agent 和 MCP 开发技能。 <sub>更新 2026-12-04 · ★ 6.4k · MIT</sub>
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - 安全研究、漏洞发现、审计和验证技能。 <sub>更新 2026-12-02 · ★ 8.6k · CC-BY-SA-4.0</sub>
 - [Context Engineering Skills](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - 面向上下文工程和 Agent 任务设计的技能集合。 <sub>更新 2026-11-27 · ★ 18.5k · MIT</sub>
-- [Agent Skills for Marketing](https://github.com/aaron-he-zhu/aaron-marketing-skills) - 覆盖 SEO、GEO、广告、邮件和增长运营的营销技能。 <sub>更新 2026-12-02 · ★ 3.2k · Apache-2.0</sub>
-- [Matt Pocock Skills](https://github.com/mattpocock/skills) - 面向 Claude Code 的 Skills 集合与工程实践。 <sub>更新 2026-11-30 · ★ 337.9k · MIT</sub>
-- [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) - 将工程方法整理为 Coding Agent Skills 的实践集合。 <sub>更新 2026-04-20 · ★ 238.1k</sub>
-- [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 面向 Agent 界面设计、前端实现和 UX 评审的技能包。 <sub>更新 2026-12-02 · ★ 157.6k · MIT</sub>
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - 用于约束 Agent 设计判断和输出质量的 Skill。 <sub>更新 2026-11-26 · ★ 124.7k · MIT</sub>
-- [Last 30 Days Skill](https://github.com/mvanhorn/last30days-skill) - 跨网站检索、研究和总结的 Agent Skill。 <sub>更新 2026-12-02 · ★ 79.5k · MIT</sub>
-- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - 覆盖营销、SEO、增长和转化流程的 Skills 集合。 <sub>更新 2026-12-02 · ★ 64.0k · MIT</sub>
-- [Obsidian Skills](https://github.com/kepano/obsidian-skills) - 面向 Obsidian 知识管理与自动化的 Agent Skills。 <sub>更新 2026-11-26 · ★ 55.8k · MIT</sub>
-- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - 面向科研检索、分析和写作的 Agent Skills。 <sub>更新 2026-11-30 · ★ 59.3k · MIT</sub>
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) - 用于生成架构图和流程图的 Agent Skill。 <sub>更新 2026-12-01 · ★ 77.8k · MIT</sub>
+- [Agent Skills for Marketing](https://github.com/aaron-he-zhu/aaron-marketing-skills) - 覆盖 SEO、GEO、广告、邮件和增长运营的营销技能。 <sub>更新 2026-12-03 · ★ 3.2k · Apache-2.0</sub>
+- [Matt Pocock Skills](https://github.com/mattpocock/skills) - 面向 Claude Code 的 Skills 集合与工程实践。 <sub>更新 2026-12-03 · ★ 338.6k · MIT</sub>
+- [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) - 将工程方法整理为 Coding Agent Skills 的实践集合。 <sub>更新 2026-04-20 · ★ 238.3k</sub>
+- [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 面向 Agent 界面设计、前端实现和 UX 评审的技能包。 <sub>更新 2026-12-03 · ★ 158.2k · MIT</sub>
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - 用于约束 Agent 设计判断和输出质量的 Skill。 <sub>更新 2026-11-26 · ★ 125.2k · MIT</sub>
+- [Last 30 Days Skill](https://github.com/mvanhorn/last30days-skill) - 跨网站检索、研究和总结的 Agent Skill。 <sub>更新 2026-12-03 · ★ 80.3k · MIT</sub>
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - 覆盖营销、SEO、增长和转化流程的 Skills 集合。 <sub>更新 2026-12-03 · ★ 64.2k · MIT</sub>
+- [Obsidian Skills](https://github.com/kepano/obsidian-skills) - 面向 Obsidian 知识管理与自动化的 Agent Skills。 <sub>更新 2026-11-26 · ★ 56.1k · MIT</sub>
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - 面向科研检索、分析和写作的 Agent Skills。 <sub>更新 2026-11-30 · ★ 59.5k · MIT</sub>
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) - 用于生成架构图和流程图的 Agent Skill。 <sub>更新 2026-12-01 · ★ 78.6k · MIT</sub>
 - [Wshobson Agents](https://github.com/wshobson/agents) - 跨多个 Coding Agent harness 的插件、Skills 和工作流集合。 <sub>更新 2026-12-02 · ★ 43.2k · MIT</sub>
 - [ai-skills](https://github.com/sanjay3290/ai-skills) - 面向 Claude Code、Cursor、Codex 和 Gemini CLI 的 24 个跨平台 Agent Skills，覆盖数据库、消息、研究、语音合成、DevOps 和 Google Workspace。 <sub>更新 2026-11-02 · ★ <1k · Apache-2.0</sub>
-- [Archify](https://github.com/tt-a1i/archify) - 将想法、计划或代码库转换为可交互图表的 Agent Skill，支持 Claude Code、Codex 等客户端。 <sub>更新 2026-12-01 · ★ 102.5k · Apache-2.0</sub>
+- [Archify](https://github.com/tt-a1i/archify) - 将想法、计划或代码库转换为可交互图表的 Agent Skill，支持 Claude Code、Codex 等客户端。 <sub>更新 2026-12-01 · ★ 103.0k · Apache-2.0</sub>
 - [baoyu-skills](https://github.com/JimLiu/baoyu-skills) - 作者 Baoyu 分享的 20 多个 Agent Skills，覆盖封面图、文章配图和公众号发布等内容创作流程。 <sub>更新 2026-11-20 · ★ 28.2k · MIT</sub>
 - [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) - 面向 AI Agent 的微信公众号 CLI 与 Skill，支持 Markdown 排版、AI 配图、预览和草稿创建。 <sub>更新 2026-11-27 · ★ 3.8k · NOASSERTION</sub>
 - [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) - 为 Claude Code 和 Codex 生成小红书图文轮播与公众号封面的 Skill，提供 28 种版式和 10 种主题。 <sub>更新 2026-10-30 · ★ 8.4k · AGPL-3.0</sub>
@@ -250,18 +250,18 @@ _2026-11-25 → 2026-12-02_
 
 ### Workflow automation
 
-- [n8n](https://github.com/n8n-io/n8n) - 可视化工作流自动化平台，支持 AI Agent 节点和外部系统连接。 <sub>更新 2026-12-02 · ★ 212.9k · NOASSERTION</sub>
-- [Dify](https://github.com/langgenius/dify) - 可视化构建 Agent、LLM 应用和工作流的开发平台。 <sub>更新 2026-12-02 · ★ 162.3k · NOASSERTION</sub>
-- [Langflow](https://github.com/langflow-ai/langflow) - 可视化编排 LLM、Agent 和 RAG 应用的工作流平台。 <sub>更新 2026-12-02 · ★ 157.1k · MIT</sub>
+- [n8n](https://github.com/n8n-io/n8n) - 可视化工作流自动化平台，支持 AI Agent 节点和外部系统连接。 <sub>更新 2026-12-04 · ★ 213.0k · NOASSERTION</sub>
+- [Dify](https://github.com/langgenius/dify) - 可视化构建 Agent、LLM 应用和工作流的开发平台。 <sub>更新 2026-12-04 · ★ 162.4k · NOASSERTION</sub>
+- [Langflow](https://github.com/langflow-ai/langflow) - 可视化编排 LLM、Agent 和 RAG 应用的工作流平台。 <sub>更新 2026-12-04 · ★ 157.1k · MIT</sub>
 
 ### Agent workflow suites
 
-- [DeerFlow](https://github.com/bytedance/deer-flow) - 面向研究、写作和知识处理的 Agent 工作流项目。 <sub>更新 2026-12-02 · ★ 86.1k · MIT</sub>
-- [gstack](https://github.com/garrytan/gstack) - 面向软件开发流程的 Claude Code 角色与工作流集合。 <sub>更新 2026-12-02 · ★ 143.3k · MIT</sub>
-- [Everything Claude Code](https://github.com/affaan-m/ECC) - Claude Code 的 Agent、Hooks 和开发工作流集合。 <sub>更新 2026-12-01 · ★ 315.3k · MIT</sub>
-- [Ruflo](https://github.com/ruvnet/ruflo) - 面向 Agent 编排、记忆管理和自治工作流的运行时。 <sub>更新 2026-12-02 · ★ 82.8k · MIT</sub>
-- [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) - 面向 AI 辅助软件开发的角色、阶段和交付工作流方法。 <sub>更新 2026-12-02 · ★ 56.1k · NOASSERTION</sub>
-- [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Claude Code 的多 Agent 协作和任务编排扩展。 <sub>更新 2026-12-02 · ★ 41.2k · MIT</sub>
+- [DeerFlow](https://github.com/bytedance/deer-flow) - 面向研究、写作和知识处理的 Agent 工作流项目。 <sub>更新 2026-12-04 · ★ 86.1k · MIT</sub>
+- [gstack](https://github.com/garrytan/gstack) - 面向软件开发流程的 Claude Code 角色与工作流集合。 <sub>更新 2026-12-04 · ★ 143.4k · MIT</sub>
+- [Everything Claude Code](https://github.com/affaan-m/ECC) - Claude Code 的 Agent、Hooks 和开发工作流集合。 <sub>更新 2026-12-01 · ★ 316.0k · MIT</sub>
+- [Ruflo](https://github.com/ruvnet/ruflo) - 面向 Agent 编排、记忆管理和自治工作流的运行时。 <sub>更新 2026-12-03 · ★ 82.8k · MIT</sub>
+- [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) - 面向 AI 辅助软件开发的角色、阶段和交付工作流方法。 <sub>更新 2026-12-04 · ★ 56.1k · NOASSERTION</sub>
+- [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - Claude Code 的多 Agent 协作和任务编排扩展。 <sub>更新 2026-12-03 · ★ 41.2k · MIT</sub>
 - [ccblog](https://github.com/Mor-Li/ccblog) - 面向微信公众号文章生成的多 Agent 自动化流水线。 <sub>更新 2026-07-20 · ★ <1k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
@@ -272,25 +272,25 @@ _2026-11-25 → 2026-12-02_
 
 ### Protocols and interaction standards
 
-- [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) - MCP 协议、规范和生态入口。 <sub>更新 2026-12-02 · ★ 9.8k · NOASSERTION</sub>
-- [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - 连接代码编辑器和 Agent 运行时的协议。 <sub>更新 2026-12-02 · ★ 4.8k · Apache-2.0</sub>
-- [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - 将 Agent 状态、事件和人机交互流式传输到前端应用。 <sub>更新 2026-12-02 · ★ 22.5k · MIT</sub>
+- [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) - MCP 协议、规范和生态入口。 <sub>更新 2026-12-03 · ★ 9.8k · NOASSERTION</sub>
+- [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - 连接代码编辑器和 Agent 运行时的协议。 <sub>更新 2026-12-03 · ★ 4.8k · Apache-2.0</sub>
+- [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - 将 Agent 状态、事件和人机交互流式传输到前端应用。 <sub>更新 2026-12-03 · ★ 22.6k · MIT</sub>
 
 ### Servers, clients and connectors
 
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - 官方 MCP Server 参考实现和示例。 <sub>更新 2026-11-30 · ★ 92.5k · NOASSERTION</sub>
-- [GitHub MCP Server](https://github.com/github/github-mcp-server) - 让 Agent 通过 MCP 使用 GitHub 数据和操作。 <sub>更新 2026-12-02 · ★ 34.9k · MIT</sub>
-- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - 基于 Playwright 的浏览器操作 MCP Server。 <sub>更新 2026-12-01 · ★ 40.4k · Apache-2.0</sub>
-- [AWS MCP](https://github.com/awslabs/mcp) - AWS 服务、知识和工具的 MCP 集合。 <sub>更新 2026-12-02 · ★ 10.0k · Apache-2.0</sub>
-- [Context7](https://github.com/upstash/context7) - 通过 MCP 为 Agent 提供最新的库和框架文档上下文。 <sub>更新 2026-12-02 · ★ 65.8k · MIT</sub>
-- [MCP Registry](https://github.com/modelcontextprotocol/registry) - MCP 官方 Server 注册表，适合作为权威的 MCP Server 发现入口。 <sub>更新 2026-12-01 · ★ 7.5k · NOASSERTION</sub>
-- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - 为 Agent 提供互联网信息访问能力的工具集。 <sub>更新 2026-11-24 · ★ 116.7k · MIT</sub>
-- [Concat](https://github.com/jub0t/Concat) - 本地优先、开源的跨平台视频编辑器（测试版），可通过 JSON-RPC API 和 MCP 进行脚本化控制。 <sub>更新 2026-12-02 · ★ 24.2k · AGPL-3.0</sub>
+- [GitHub MCP Server](https://github.com/github/github-mcp-server) - 让 Agent 通过 MCP 使用 GitHub 数据和操作。 <sub>更新 2026-12-03 · ★ 34.9k · MIT</sub>
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - 基于 Playwright 的浏览器操作 MCP Server。 <sub>更新 2026-12-01 · ★ 40.5k · Apache-2.0</sub>
+- [AWS MCP](https://github.com/awslabs/mcp) - AWS 服务、知识和工具的 MCP 集合。 <sub>更新 2026-12-04 · ★ 10.0k · Apache-2.0</sub>
+- [Context7](https://github.com/upstash/context7) - 通过 MCP 为 Agent 提供最新的库和框架文档上下文。 <sub>更新 2026-12-03 · ★ 65.8k · MIT</sub>
+- [MCP Registry](https://github.com/modelcontextprotocol/registry) - MCP 官方 Server 注册表，适合作为权威的 MCP Server 发现入口。 <sub>更新 2026-12-03 · ★ 7.5k · NOASSERTION</sub>
+- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - 为 Agent 提供互联网信息访问能力的工具集。 <sub>更新 2026-11-24 · ★ 117.0k · MIT</sub>
+- [Concat](https://github.com/jub0t/Concat) - 本地优先、开源的跨平台视频编辑器（测试版），可通过 JSON-RPC API 和 MCP 进行脚本化控制。 <sub>更新 2026-12-03 · ★ 24.4k · AGPL-3.0</sub>
 
 ### Collections and courses
 
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP Server 发现目录。 <sub>更新 2026-12-01 · ★ 98.7k · MIT</sub>
-- [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - 面向 Model Context Protocol 的跨语言入门课程。 <sub>更新 2026-12-02 · ★ 17.8k · MIT</sub>
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP Server 发现目录。 <sub>更新 2026-12-03 · ★ 98.8k · MIT</sub>
+- [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - 面向 Model Context Protocol 的跨语言入门课程。 <sub>更新 2026-12-03 · ★ 17.8k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -300,26 +300,26 @@ _2026-11-25 → 2026-12-02_
 
 ### Coding agent products
 
-- [Claude Code](https://github.com/anthropics/claude-code) - 面向代码仓库的终端 Coding Agent，支持工具调用和开发工作流。 <sub>更新 2026-12-02 · ★ 157.9k</sub>
-- [Codex](https://github.com/openai/codex) - 支持沙箱执行的开源终端 Coding Agent。 <sub>更新 2026-12-02 · ★ 137.1k · Apache-2.0</sub>
-- [OpenCode](https://github.com/anomalyco/opencode) - 开源、模型无关的终端 Coding Agent。 <sub>更新 2026-12-02 · ★ 230.7k · MIT</sub>
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google Gemini 的开源终端 Agent，支持终端和 MCP 工作流。 <sub>更新 2026-12-02 · ★ 109.5k · Apache-2.0</sub>
-- [OpenHands](https://github.com/OpenHands/OpenHands) - 支持终端、浏览器和沙箱执行的软件开发 Agent 平台。 <sub>更新 2026-12-02 · ★ 94.8k · MIT</sub>
-- [Cline](https://github.com/cline/cline) - 可在 VS Code 中执行工具调用和代码任务的模型无关 Agent。 <sub>更新 2026-12-01 · ★ 72.0k · Apache-2.0</sub>
-- [Aider](https://github.com/Aider-AI/aider) - 面向 Git 仓库的终端结对编程工具。 <sub>更新 2026-05-22 · ★ 50.3k · Apache-2.0</sub>
+- [Claude Code](https://github.com/anthropics/claude-code) - 面向代码仓库的终端 Coding Agent，支持工具调用和开发工作流。 <sub>更新 2026-12-04 · ★ 158.0k</sub>
+- [Codex](https://github.com/openai/codex) - 支持沙箱执行的开源终端 Coding Agent。 <sub>更新 2026-12-04 · ★ 137.3k · Apache-2.0</sub>
+- [OpenCode](https://github.com/anomalyco/opencode) - 开源、模型无关的终端 Coding Agent。 <sub>更新 2026-12-04 · ★ 230.9k · MIT</sub>
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google Gemini 的开源终端 Agent，支持终端和 MCP 工作流。 <sub>更新 2026-12-04 · ★ 109.6k · Apache-2.0</sub>
+- [OpenHands](https://github.com/OpenHands/OpenHands) - 支持终端、浏览器和沙箱执行的软件开发 Agent 平台。 <sub>更新 2026-12-04 · ★ 94.8k · MIT</sub>
+- [Cline](https://github.com/cline/cline) - 可在 VS Code 中执行工具调用和代码任务的模型无关 Agent。 <sub>更新 2026-12-03 · ★ 72.1k · Apache-2.0</sub>
+- [Aider](https://github.com/Aider-AI/aider) - 面向 Git 仓库的终端结对编程工具。 <sub>更新 2026-05-22 · ★ 50.4k · Apache-2.0</sub>
 - [SWE-agent](https://github.com/SWE-agent/SWE-agent) - 针对真实 GitHub Issue 的软件工程 Agent。 <sub>更新 2026-11-23 · ★ 20.9k · MIT</sub>
-- [Continue](https://github.com/continuedev/continue) - 可连接不同模型的开源代码助手和 Agent 平台。 <sub>更新 2026-11-29 · ★ 36.6k · Apache-2.0</sub>
-- [Qwen Code](https://github.com/QwenLM/qwen-code) - 面向终端代码开发和任务执行的开源 Agent。 <sub>更新 2026-12-02 · ★ 31.1k · Apache-2.0</sub>
-- [Pi](https://github.com/earendil-works/pi) - 面向终端任务执行的 Coding Agent 和可扩展运行时。 <sub>更新 2026-12-02 · ★ 125.3k · MIT</sub>
-- [Goose](https://github.com/aaif-goose/goose) - 可扩展的代码和任务执行 Agent，支持工具与模型集成。 <sub>更新 2026-12-02 · ★ 57.3k · Apache-2.0</sub>
-- [CC Switch](https://github.com/farion1231/cc-switch) - 管理 Coding Agent 配置与模型切换的桌面工具。 <sub>更新 2026-12-02 · ★ 158.8k · MIT</sub>
+- [Continue](https://github.com/continuedev/continue) - 可连接不同模型的开源代码助手和 Agent 平台。 <sub>更新 2026-12-03 · ★ 36.6k · Apache-2.0</sub>
+- [Qwen Code](https://github.com/QwenLM/qwen-code) - 面向终端代码开发和任务执行的开源 Agent。 <sub>更新 2026-12-04 · ★ 31.1k · Apache-2.0</sub>
+- [Pi](https://github.com/earendil-works/pi) - 面向终端任务执行的 Coding Agent 和可扩展运行时。 <sub>更新 2026-12-04 · ★ 125.5k · MIT</sub>
+- [Goose](https://github.com/aaif-goose/goose) - 可扩展的代码和任务执行 Agent，支持工具与模型集成。 <sub>更新 2026-12-03 · ★ 57.3k · Apache-2.0</sub>
+- [CC Switch](https://github.com/farion1231/cc-switch) - 管理 Coding Agent 配置与模型切换的桌面工具。 <sub>更新 2026-12-04 · ★ 159.0k · MIT</sub>
 - [Claude Code Router](https://github.com/musistudio/claude-code-router) - 为 Claude Code 提供模型路由和工具编排能力。 <sub>更新 2026-11-21 · ★ 38.5k · MIT</sub>
 - [Tabby](https://github.com/TabbyML/tabby) - 可自托管的代码补全和 Coding Assistant 平台。 <sub>更新 2026-06-30 · ★ 33.9k · NOASSERTION</sub>
 - [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot) - 通过 Agent 协助生成和迭代软件项目的开发工具。 <sub>更新 2026-06-18 · ★ 33.6k · NOASSERTION</sub>
 
 ### Review and repository automation
 
-- [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - 自动分析 Pull Request 并生成审查、说明和改进建议。 <sub>更新 2026-12-02 · ★ 16.8k · MIT</sub>
+- [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - 自动分析 Pull Request 并生成审查、说明和改进建议。 <sub>更新 2026-12-02 · ★ 16.9k · MIT</sub>
 - [AGENTS.md](https://github.com/agentsmd/agents.md) - 在代码仓库中声明 Agent 约束、命令和工作流的通用格式。 <sub>更新 2026-09-10 · ★ 25.8k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
@@ -330,33 +330,33 @@ _2026-11-25 → 2026-12-02_
 
 ### Agent frameworks and SDKs
 
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - 支持工具、handoffs、guardrails 和 tracing 的 Python Agent SDK。 <sub>更新 2026-12-02 · ★ 31.0k · MIT</sub>
-- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - 面向类型安全、结构化输出和可测试 Agent 的 Python 框架。 <sub>更新 2026-12-02 · ★ 21.5k · MIT</sub>
-- [LangGraph](https://github.com/langchain-ai/langgraph) - 面向有状态、可分支和可恢复 Agent 工作流的图编排框架。 <sub>更新 2026-12-02 · ★ 45.7k · MIT</sub>
-- [LangChain](https://github.com/langchain-ai/langchain) - 提供模型、工具、检索和 Agent 组合能力的开发框架。 <sub>更新 2026-12-02 · ★ 150.3k · MIT</sub>
-- [CrewAI](https://github.com/crewAIInc/crewAI) - 通过角色和任务组织多 Agent 协作。 <sub>更新 2026-12-02 · ★ 61.4k · MIT</sub>
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - 支持工具、handoffs、guardrails 和 tracing 的 Python Agent SDK。 <sub>更新 2026-12-04 · ★ 31.0k · MIT</sub>
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - 面向类型安全、结构化输出和可测试 Agent 的 Python 框架。 <sub>更新 2026-12-04 · ★ 21.5k · MIT</sub>
+- [LangGraph](https://github.com/langchain-ai/langgraph) - 面向有状态、可分支和可恢复 Agent 工作流的图编排框架。 <sub>更新 2026-12-04 · ★ 45.8k · MIT</sub>
+- [LangChain](https://github.com/langchain-ai/langchain) - 提供模型、工具、检索和 Agent 组合能力的开发框架。 <sub>更新 2026-12-03 · ★ 150.4k · MIT</sub>
+- [CrewAI](https://github.com/crewAIInc/crewAI) - 通过角色和任务组织多 Agent 协作。 <sub>更新 2026-12-04 · ★ 61.5k · MIT</sub>
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft 的多 Agent 对话和编排框架。 <sub>更新 2026-11-12 · ★ 62.0k · CC-BY-4.0 · 已归档</sub>
-- [Google ADK](https://github.com/google/adk-python) - 面向代码优先 Agent、评估和部署的 Google 开发框架。 <sub>更新 2026-12-02 · ★ 22.5k · Apache-2.0</sub>
-- [smolagents](https://github.com/huggingface/smolagents) - Hugging Face 的轻量代码型 Agent 框架。 <sub>更新 2026-12-02 · ★ 30.6k · Apache-2.0</sub>
-- [Agno](https://github.com/agno-agi/agno) - 支持模型、工具、知识和记忆的轻量 Agent 框架。 <sub>更新 2026-12-02 · ★ 43.4k · Apache-2.0</sub>
-- [Mastra](https://github.com/mastra-ai/mastra) - 面向 TypeScript Agent、工作流、记忆和可观测性的框架。 <sub>更新 2026-12-02 · ★ 30.0k · NOASSERTION</sub>
-- [DSPy](https://github.com/stanfordnlp/dspy) - 以程序化方式优化提示词和语言模型调用。 <sub>更新 2026-12-02 · ★ 39.4k · MIT</sub>
-- [Stagehand](https://github.com/browserbase/stagehand) - 结合自然语言和 Playwright 构建浏览器 Agent 的框架。 <sub>更新 2026-12-02 · ★ 26.2k · MIT</sub>
-- [mcp-use](https://github.com/mcp-use/mcp-use) - 使用 MCP 构建 Agent 和客户端应用的开发库。 <sub>更新 2026-12-02 · ★ 11.0k · MIT</sub>
+- [Google ADK](https://github.com/google/adk-python) - 面向代码优先 Agent、评估和部署的 Google 开发框架。 <sub>更新 2026-12-04 · ★ 22.5k · Apache-2.0</sub>
+- [smolagents](https://github.com/huggingface/smolagents) - Hugging Face 的轻量代码型 Agent 框架。 <sub>更新 2026-12-02 · ★ 30.7k · Apache-2.0</sub>
+- [Agno](https://github.com/agno-agi/agno) - 支持模型、工具、知识和记忆的轻量 Agent 框架。 <sub>更新 2026-12-04 · ★ 43.4k · Apache-2.0</sub>
+- [Mastra](https://github.com/mastra-ai/mastra) - 面向 TypeScript Agent、工作流、记忆和可观测性的框架。 <sub>更新 2026-12-04 · ★ 30.0k · NOASSERTION</sub>
+- [DSPy](https://github.com/stanfordnlp/dspy) - 以程序化方式优化提示词和语言模型调用。 <sub>更新 2026-12-03 · ★ 39.4k · MIT</sub>
+- [Stagehand](https://github.com/browserbase/stagehand) - 结合自然语言和 Playwright 构建浏览器 Agent 的框架。 <sub>更新 2026-12-04 · ★ 26.2k · MIT</sub>
+- [mcp-use](https://github.com/mcp-use/mcp-use) - 使用 MCP 构建 Agent 和客户端应用的开发库。 <sub>更新 2026-12-03 · ★ 11.1k · MIT</sub>
 
 
 ### Multi-agent platforms
 
 - [CAMEL](https://github.com/camel-ai/camel) - 面向多 Agent 协作、模拟和研究的框架。 <sub>更新 2026-11-30 · ★ 18.1k · Apache-2.0</sub>
-- [MiroFish](https://github.com/666ghj/MiroFish) - 用于群体智能、预测和多 Agent 模拟的开源平台。 <sub>更新 2026-10-16 · ★ 87.4k · AGPL-3.0</sub>
+- [MiroFish](https://github.com/666ghj/MiroFish) - 用于群体智能、预测和多 Agent 模拟的开源平台。 <sub>更新 2026-10-16 · ★ 87.5k · AGPL-3.0</sub>
 
 ### Agent infrastructure, UI and observability
 
-- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - 支持插件化扩展和工具调用的 Agent harness。 <sub>更新 2026-11-28 · ★ 290.2k · MIT</sub>
-- [E2B](https://github.com/e2b-dev/e2b) - 为 Agent 生成代码和执行任务提供隔离的云端环境。 <sub>更新 2026-12-02 · ★ 15.1k · Apache-2.0</sub>
-- [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Agent-native 应用、生成式 UI、共享状态和人工审批流程。 <sub>更新 2026-12-02 · ★ 39.1k · MIT</sub>
-- [Headroom](https://github.com/headroomlabs-ai/headroom) - 压缩上下文和工具输出，降低 Agent 长上下文开销。 <sub>更新 2026-12-02 · ★ 81.4k · Apache-2.0</sub>
-- [LiteLLM](https://github.com/BerriAI/litellm) - 统一多模型调用、路由、回退和成本治理的网关。 <sub>更新 2026-12-02 · ★ 64.4k · NOASSERTION</sub>
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - 支持插件化扩展和工具调用的 Agent harness。 <sub>更新 2026-11-28 · ★ 290.6k · MIT</sub>
+- [E2B](https://github.com/e2b-dev/e2b) - 为 Agent 生成代码和执行任务提供隔离的云端环境。 <sub>更新 2026-12-03 · ★ 15.1k · Apache-2.0</sub>
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Agent-native 应用、生成式 UI、共享状态和人工审批流程。 <sub>更新 2026-12-04 · ★ 39.1k · MIT</sub>
+- [Headroom](https://github.com/headroomlabs-ai/headroom) - 压缩上下文和工具输出，降低 Agent 长上下文开销。 <sub>更新 2026-12-04 · ★ 81.5k · Apache-2.0</sub>
+- [LiteLLM](https://github.com/BerriAI/litellm) - 统一多模型调用、路由、回退和成本治理的网关。 <sub>更新 2026-12-04 · ★ 64.4k · NOASSERTION</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -366,32 +366,32 @@ _2026-11-25 → 2026-12-02_
 
 ### RAG and data layer
 
-- [LlamaIndex](https://github.com/run-llama/llama_index) - 数据连接、索引、检索和 Agent 应用框架。 <sub>更新 2026-12-02 · ★ 53.1k · MIT</sub>
-- [Haystack](https://github.com/deepset-ai/haystack) - 用于搜索、RAG 和 Agent Pipeline 的模块化框架。 <sub>更新 2026-12-02 · ★ 27.2k · Apache-2.0</sub>
+- [LlamaIndex](https://github.com/run-llama/llama_index) - 数据连接、索引、检索和 Agent 应用框架。 <sub>更新 2026-12-03 · ★ 53.1k · MIT</sub>
+- [Haystack](https://github.com/deepset-ai/haystack) - 用于搜索、RAG 和 Agent Pipeline 的模块化框架。 <sub>更新 2026-12-03 · ★ 27.2k · Apache-2.0</sub>
 - [Chroma](https://github.com/chroma-core/chroma) - 面向 AI 应用的开源向量数据库。 <sub>更新 2026-11-28 · ★ 29.8k · Apache-2.0</sub>
-- [Qdrant](https://github.com/qdrant/qdrant) - 支持过滤和相似度检索的向量数据库。 <sub>更新 2026-12-02 · ★ 35.9k · Apache-2.0</sub>
-- [pgvector](https://github.com/pgvector/pgvector) - 在 PostgreSQL 中实现向量相似度搜索。 <sub>更新 2026-12-02 · ★ 23.9k · NOASSERTION</sub>
+- [Qdrant](https://github.com/qdrant/qdrant) - 支持过滤和相似度检索的向量数据库。 <sub>更新 2026-12-03 · ★ 35.9k · Apache-2.0</sub>
+- [pgvector](https://github.com/pgvector/pgvector) - 在 PostgreSQL 中实现向量相似度搜索。 <sub>更新 2026-12-04 · ★ 23.9k · NOASSERTION</sub>
 - [GraphRAG](https://github.com/microsoft/graphrag) - 将图结构和社区摘要结合到检索增强生成中的系统。 <sub>更新 2026-12-01 · ★ 36.8k · MIT</sub>
-- [Azure Search OpenAI Demo](https://github.com/Azure-Samples/azure-search-openai-demo) - Azure AI Search 与 Azure OpenAI 的企业 RAG 代表样例，持续维护。 <sub>更新 2026-11-26 · ★ 7.8k · MIT</sub>
-- [Firecrawl](https://github.com/firecrawl/firecrawl) - 将网页转换为适合 LLM 和 Agent 使用的结构化内容的数据平台。 <sub>更新 2026-12-02 · ★ 215.3k · AGPL-3.0</sub>
-- [Crawl4AI](https://github.com/unclecode/crawl4ai) - 面向 LLM 和 Agent 的开源网页抓取与爬取框架。 <sub>更新 2026-11-30 · ★ 88.4k · Apache-2.0</sub>
+- [Azure Search OpenAI Demo](https://github.com/Azure-Samples/azure-search-openai-demo) - Azure AI Search 与 Azure OpenAI 的企业 RAG 代表样例，持续维护。 <sub>更新 2026-12-03 · ★ 7.8k · MIT</sub>
+- [Firecrawl](https://github.com/firecrawl/firecrawl) - 将网页转换为适合 LLM 和 Agent 使用的结构化内容的数据平台。 <sub>更新 2026-12-04 · ★ 216.3k · AGPL-3.0</sub>
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) - 面向 LLM 和 Agent 的开源网页抓取与爬取框架。 <sub>更新 2026-11-30 · ★ 88.5k · Apache-2.0</sub>
 - [MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) - 支持小红书、抖音、快手、B 站、微博、贴吧和知乎等平台的内容与评论采集工具。 <sub>更新 2026-11-26 · ★ 72.1k · NOASSERTION</sub>
 
 ### Agent memory
 
 - [Mem0](https://github.com/mem0ai/mem0) - 跨会话记忆、时间检索和 Agent 上下文管理。 <sub>更新 2026-11-27 · ★ 70.0k · Apache-2.0</sub>
 - [Letta](https://github.com/letta-ai/letta) - 支持有状态 Agent 和可编辑长期记忆的平台。 <sub>更新 2026-10-18 · ★ 25.6k · Apache-2.0</sub>
-- [Cognee](https://github.com/topoteretes/cognee) - 将知识图谱、记忆和检索组合起来的 Agent 数据层。 <sub>更新 2026-12-02 · ★ 33.8k · Apache-2.0</sub>
-- [OpenViking](https://github.com/volcengine/OpenViking) - 面向 Agent 记忆、知识和 Skills 的上下文数据库。 <sub>更新 2026-12-02 · ★ 43.1k · AGPL-3.0</sub>
-- [Hindsight](https://github.com/vectorize-io/hindsight) - 面向长期记忆和个性化检索的 Agent 记忆系统。 <sub>更新 2026-12-02 · ★ 64.6k · MIT</sub>
+- [Cognee](https://github.com/topoteretes/cognee) - 将知识图谱、记忆和检索组合起来的 Agent 数据层。 <sub>更新 2026-12-03 · ★ 33.8k · Apache-2.0</sub>
+- [OpenViking](https://github.com/volcengine/OpenViking) - 面向 Agent 记忆、知识和 Skills 的上下文数据库。 <sub>更新 2026-12-04 · ★ 43.2k · AGPL-3.0</sub>
+- [Hindsight](https://github.com/vectorize-io/hindsight) - 面向长期记忆和个性化检索的 Agent 记忆系统。 <sub>更新 2026-12-03 · ★ 64.7k · MIT</sub>
 
 ### Research and knowledge workflows
 
-- [Claude Code Memory](https://github.com/thedotmack/claude-mem) - 为 Coding Agent 保存和检索跨会话工作上下文。 <sub>更新 2026-12-02 · ★ 121.4k · Apache-2.0</sub>
+- [Claude Code Memory](https://github.com/thedotmack/claude-mem) - 为 Coding Agent 保存和检索跨会话工作上下文。 <sub>更新 2026-12-03 · ★ 121.6k · Apache-2.0</sub>
 - [AutoResearch](https://github.com/karpathy/autoresearch) - 让 Agent 自动修改实验代码并迭代运行研究实验的工作流。 <sub>更新 2026-03-26 · ★ 101.0k</sub>
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) - 用于代码库理解、可视化和知识图谱构建的 Agent 工具。 <sub>更新 2026-11-25 · ★ 95.2k · MIT</sub>
-- [CodeGraph](https://github.com/colbymchenry/codegraph) - 将代码库建模为知识图谱，帮助 Coding Agent 理解和导航代码。 <sub>更新 2026-12-02 · ★ 79.4k · MIT</sub>
-- [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - 可接入多种 LLM 的自主深度研究 Agent，能够围绕任意数据进行调研并生成报告。 <sub>更新 2026-11-28 · ★ 31.0k · Apache-2.0</sub>
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) - 用于代码库理解、可视化和知识图谱构建的 Agent 工具。 <sub>更新 2026-11-25 · ★ 95.3k · MIT</sub>
+- [CodeGraph](https://github.com/colbymchenry/codegraph) - 将代码库建模为知识图谱，帮助 Coding Agent 理解和导航代码。 <sub>更新 2026-12-04 · ★ 79.5k · MIT</sub>
+- [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - 可接入多种 LLM 的自主深度研究 Agent，能够围绕任意数据进行调研并生成报告。 <sub>更新 2026-11-28 · ★ 31.1k · Apache-2.0</sub>
 
 ### RAG collections
 
@@ -406,16 +406,16 @@ _2026-11-25 → 2026-12-02_
 
 ### Evaluation and red teaming
 
-- [Promptfoo](https://github.com/promptfoo/promptfoo) - 覆盖 Prompt、Agent 与 RAG 测试、红队和 CI/CD 的评测工具。 <sub>更新 2026-12-02 · ★ 27.9k · MIT</sub>
-- [DeepEval](https://github.com/confident-ai/deepeval) - 活跃的 LLM 与 Agent 评测框架，可与 Langfuse、Phoenix 组成评测链路。 <sub>更新 2026-12-02 · ★ 19.9k · Apache-2.0</sub>
-- [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft 开源的生成式 AI 风险识别与红队框架。 <sub>更新 2026-12-02 · ★ 5.2k · MIT</sub>
-- [garak](https://github.com/NVIDIA/garak) - NVIDIA 的 LLM 漏洞扫描器，覆盖提示注入、数据泄露和幻觉等探测。 <sub>更新 2026-12-02 · ★ 10.3k · Apache-2.0</sub>
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - 覆盖 Prompt、Agent 与 RAG 测试、红队和 CI/CD 的评测工具。 <sub>更新 2026-12-03 · ★ 28.0k · MIT</sub>
+- [DeepEval](https://github.com/confident-ai/deepeval) - 活跃的 LLM 与 Agent 评测框架，可与 Langfuse、Phoenix 组成评测链路。 <sub>更新 2026-12-03 · ★ 19.9k · Apache-2.0</sub>
+- [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft 开源的生成式 AI 风险识别与红队框架。 <sub>更新 2026-12-03 · ★ 5.3k · MIT</sub>
+- [garak](https://github.com/NVIDIA/garak) - NVIDIA 的 LLM 漏洞扫描器，覆盖提示注入、数据泄露和幻觉等探测。 <sub>更新 2026-12-04 · ★ 10.3k · Apache-2.0</sub>
 - [AI Agent Evals](https://github.com/microsoft/ai-agent-evals) - 以 GitHub Action 形式运行 Agent 评测，展示评测进入 CI 的工程实践。 <sub>更新 2026-05-20 · ★ <1k · MIT</sub>
 
 ### Observability and tracing
 
-- [Langfuse](https://github.com/langfuse/langfuse) - 面向 LLM 和 Agent 的 tracing、评估、提示词和数据集平台。 <sub>更新 2026-12-02 · ★ 38.1k · NOASSERTION</sub>
-- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - AI 应用和 Agent 的可观测性与评估工具。 <sub>更新 2026-12-02 · ★ 12.5k · NOASSERTION</sub>
+- [Langfuse](https://github.com/langfuse/langfuse) - 面向 LLM 和 Agent 的 tracing、评估、提示词和数据集平台。 <sub>更新 2026-12-04 · ★ 38.2k · NOASSERTION</sub>
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - AI 应用和 Agent 的可观测性与评估工具。 <sub>更新 2026-12-04 · ★ 12.5k · NOASSERTION</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -427,8 +427,8 @@ _2026-11-25 → 2026-12-02_
 
 - [OPB-Skills](https://github.com/chendongqi/OPB-Skills) - 覆盖产品、研发、设计、营销和运营的虚拟团队 Skills。 <sub>更新 2026-02-11 · ★ <1k</sub>
 - [AGI-Super-Team](https://github.com/aAAaqwq/AGI-Super-Team) - 多角色、跨客户端的 AI 虚拟团队方案。 <sub>更新 2026-12-02 · ★ <1k · MIT</sub>
-- [Agency Agents](https://github.com/msitarzewski/agency-agents) - 带职责、沟通风格和交付物定义的专业角色库。 <sub>更新 2026-11-09 · ★ 172.8k · MIT</sub>
-- [Kompany](https://github.com/Fei2-Labs/Kompany) - C-suite 角色、任务分类和多 Agent 协作方向。 <sub>更新 2026-11-04 · ★ <1k · AGPL-3.0</sub>
+- [Agency Agents](https://github.com/msitarzewski/agency-agents) - 带职责、沟通风格和交付物定义的专业角色库。 <sub>更新 2026-12-03 · ★ 173.0k · MIT</sub>
+- [Kompany](https://github.com/Fei2-Labs/Kompany) - C-suite 角色、任务分类和多 Agent 协作方向。 <sub>更新 2026-12-03 · ★ <1k · AGPL-3.0</sub>
 - [solo-founder-os](https://github.com/alex-jb/solo-founder-os) - 面向独立创始人的角色、共享资料和 Agent 通信方案。 <sub>更新 2026-07-08 · ★ <1k · MIT</sub>
 - [MetaGPT](https://github.com/FoundationAgents/MetaGPT) - 使用角色分工模拟软件公司的多 Agent 框架。 <sub>更新 2026-01-21 · ★ 71.6k · MIT</sub>
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - 通过不同角色 Agent 模拟软件公司的协作式开发。 <sub>更新 2026-11-06 · ★ 34.9k · Apache-2.0</sub>
@@ -452,15 +452,15 @@ _2026-11-25 → 2026-12-02_
 
 ### Courses and tutorials
 
-- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Microsoft 提供的 12 课 AI Agent 入门课程。 <sub>更新 2026-12-02 · ★ 81.5k · MIT</sub>
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Microsoft 提供的 12 课 AI Agent 入门课程。 <sub>更新 2026-12-03 · ★ 81.7k · MIT</sub>
 - [Datawhale Self-LLM](https://github.com/datawhalechina/self-llm) - 中文大模型部署、使用和实践资料。 <sub>更新 2026-11-17 · ★ 32.9k · Apache-2.0</sub>
-- [LLM Course](https://github.com/mlabonne/llm-course) - 通过路线图和 Colab 笔记本学习大语言模型的课程资源。 <sub>更新 2026-02-05 · ★ 85.4k · Apache-2.0</sub>
+- [LLM Course](https://github.com/mlabonne/llm-course) - 通过路线图和 Colab 笔记本学习大语言模型的课程资源。 <sub>更新 2026-02-05 · ★ 85.5k · Apache-2.0</sub>
 - [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) - Hugging Face 的扩散模型在线课程资料。 <sub>更新 2026-11-17 · ★ 4.4k · Apache-2.0</sub>
 - [动手学大模型应用开发](https://github.com/datawhalechina/llm-universe) - 面向初学者的大模型应用开发教程。 <sub>更新 2026-11-25 · ★ 14.4k</sub>
 - [Happy-LLM](https://github.com/datawhalechina/happy-llm) - 从原理到训练流程学习大语言模型的中文教程。 <sub>更新 2026-08-08 · ★ 35.2k · NOASSERTION</sub>
-- [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - 使用 OpenAI API 的示例与实践指南。 <sub>更新 2026-12-01 · ★ 77.6k · MIT</sub>
-- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) - 通过逐步实现理解 Coding Agent 架构和工具调用的教程项目。 <sub>更新 2026-11-15 · ★ 81.2k · MIT</sub>
-- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - 微软官方、体系化的生成式 AI 入门课程。 <sub>更新 2026-12-02 · ★ 124.7k · MIT</sub>
+- [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - 使用 OpenAI API 的示例与实践指南。 <sub>更新 2026-12-03 · ★ 77.6k · MIT</sub>
+- [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) - 通过逐步实现理解 Coding Agent 架构和工具调用的教程项目。 <sub>更新 2026-11-15 · ★ 81.3k · MIT</sub>
+- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - 微软官方、体系化的生成式 AI 入门课程。 <sub>更新 2026-12-03 · ★ 124.8k · MIT</sub>
 - [OpenAI Workshop](https://github.com/microsoft/OpenAIWorkshop) - 仍在维护的 OpenAI 与 Azure AI 工作坊，可作为入门课程之后的进阶路径。 <sub>更新 2026-11-24 · ★ <1k · MIT</sub>
 
 ### Reference collections
@@ -469,7 +469,7 @@ _2026-11-25 → 2026-12-02_
 - [Awesome Generative AI Guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) - 按使用、构建、理解和学习路径组织的生成式 AI 指南。 <sub>更新 2026-11-02 · ★ 30.5k · MIT</sub>
 - [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) - AI 课程、书籍、讲座、论文和工具入口。 <sub>更新 2026-08-15 · ★ 16.9k · MIT</sub>
 - [Awesome LLM Papers](https://github.com/guyulongcs/Awesome-LLM-papers) - LLM 论文与主题精读索引。 <sub>更新 2026-09-19 · ★ <1k</sub>
-- [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) - 提示词案例和基础参考。 <sub>更新 2026-12-02 · ★ 179.1k · NOASSERTION</sub>
+- [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) - 提示词案例和基础参考。 <sub>更新 2026-12-03 · ★ 179.2k · NOASSERTION</sub>
 - [Awesome ChatGPT Prompts Zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) - 中文提示词案例集合。 <sub>已失效</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
@@ -485,24 +485,24 @@ _2026-11-25 → 2026-12-02_
 ### Skills and MCP extensions
 
 - [Azure Skills](https://github.com/microsoft/azure-skills) - Azure Skills、Azure MCP 和 Foundry MCP 的综合入口。 <sub>更新 2026-12-02 · ★ 1.7k · MIT</sub>
-- [Microsoft Skills](https://github.com/microsoft/skills) - Microsoft Foundry 与 Azure 开发的模块化 Agent Skills 集合。 <sub>更新 2026-12-02 · ★ 3.3k · MIT</sub>
-- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub 官方 Copilot Agents、Instructions、Skills、Hooks 和 Plugins 资源库。 <sub>更新 2026-12-02 · ★ 41.8k · MIT</sub>
+- [Microsoft Skills](https://github.com/microsoft/skills) - Microsoft Foundry 与 Azure 开发的模块化 Agent Skills 集合。 <sub>更新 2026-12-03 · ★ 3.3k · MIT</sub>
+- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub 官方 Copilot Agents、Instructions、Skills、Hooks 和 Plugins 资源库。 <sub>更新 2026-12-04 · ★ 41.8k · MIT</sub>
 - [Skills and MCPs](https://github.com/msftse-org/skills-and-mcps) - MAF Python SDK、Foundry Agents 和 MCP 实践示例。 <sub>更新 2026-03-11 · ★ <1k</sub>
 
 ### Agent SDKs and frameworks
 
-- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft Agent Framework 的开发入口和示例。 <sub>更新 2026-12-02 · ★ <1k · MIT</sub>
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft Agent Framework 的开发入口和示例。 <sub>更新 2026-12-03 · ★ <1k · MIT</sub>
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft 的模型、插件和 Agent 编排 SDK。 <sub>更新 2026-12-02 · ★ 28.8k · MIT</sub>
-- [GitHub Copilot SDK](https://github.com/github/copilot-sdk) - 将 GitHub Copilot 能力集成到应用和自动化流程的 SDK。 <sub>更新 2026-12-02 · ★ 10.7k · MIT</sub>
+- [GitHub Copilot SDK](https://github.com/github/copilot-sdk) - 将 GitHub Copilot 能力集成到应用和自动化流程的 SDK。 <sub>更新 2026-12-04 · ★ 10.7k · MIT</sub>
 
 ### Foundry and Azure samples
 
 - [Azure AI Foundry Agents Samples](https://github.com/Azure-Samples/ai-foundry-agents-samples) - Foundry Agents 官方示例集合。 <sub>更新 2026-02-03 · ★ <1k · MIT</sub>
-- [Python OpenAI Demos](https://github.com/Azure-Samples/python-openai-demos) - Python OpenAI、RAG、向量检索和混合检索示例。 <sub>更新 2026-11-26 · ★ <1k · MIT</sub>
+- [Python OpenAI Demos](https://github.com/Azure-Samples/python-openai-demos) - Python OpenAI、RAG、向量检索和混合检索示例。 <sub>更新 2026-12-03 · ★ <1k · MIT</sub>
 - [Agent Playground](https://github.com/Azure-Samples/agent-playground) - 规划、编排、记忆、错误恢复和 Agent 通信 Playground。 <sub>更新 2026-04-21 · ★ <1k · MIT</sub>
 - [Agent Framework Samples](https://github.com/kinfey/Agent-Framework-Samples) - Microsoft Agent Framework、GitHub Models 和 Foundry Agent Service 示例。 <sub>更新 2026-06-20 · ★ <1k · MIT</sub>
 - [Azure AI Samples](https://github.com/Azure-Samples/azureai-samples) - Azure AI 官方社区样例入口，适合作为服务全景导航。 <sub>更新 2026-10-06 · ★ <1k · MIT</sub>
-- [Foundry Samples](https://github.com/microsoft-foundry/foundry-samples) - Microsoft Foundry 主线样例仓库，覆盖多语言与基础设施样例。 <sub>更新 2026-12-02 · ★ <1k · MIT</sub>
+- [Foundry Samples](https://github.com/microsoft-foundry/foundry-samples) - Microsoft Foundry 主线样例仓库，覆盖多语言与基础设施样例。 <sub>更新 2026-12-03 · ★ <1k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -512,29 +512,29 @@ _2026-11-25 → 2026-12-02_
 
 ### Awesome lists
 
-- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - 可运行的 AI Agent、Agent Skills、RAG 和 LLM 应用集合。 <sub>更新 2026-12-02 · ★ 146.6k · Apache-2.0</sub>
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - 可运行的 AI Agent、Agent Skills、RAG 和 LLM 应用集合。 <sub>更新 2026-12-02 · ★ 146.8k · Apache-2.0</sub>
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - AI Agent 项目、框架和应用发现入口。 <sub>更新 2026-08-21 · ★ 31.2k · NOASSERTION</sub>
 - [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) - Claude Skills 和相关资源的精选目录。 <sub>更新 2026-09-18 · ★ 80.9k</sub>
-- [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - 跨 Agent 客户端的 Skills 发现与参考入口。 <sub>更新 2026-11-29 · ★ 37.7k · MIT</sub>
+- [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - 跨 Agent 客户端的 Skills 发现与参考入口。 <sub>更新 2026-11-29 · ★ 37.8k · MIT</sub>
 - [Awesome Skills](https://github.com/vivy-yi/awesome-skills) - 跨领域 Agent Skills 聚合列表。 <sub>更新 2026-06-07 · ★ <1k · MIT</sub>
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP Server 发现目录。 <sub>更新 2026-12-01 · ★ 98.7k · MIT</sub>
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - MCP Server 发现目录。 <sub>更新 2026-12-03 · ★ 98.8k · MIT</sub>
 - [Awesome RAG](https://github.com/brandonhimpfen/awesome-rag) - RAG 框架、向量数据库和检索工具发现入口。 <sub>更新 2026-09-06 · ★ <1k</sub>
 - [Awesome Solo AI](https://github.com/yerdaulet-damir/awesome-solo-ai) - 面向独立开发者和 Solopreneur 的 AI 工具与业务链路。 <sub>更新 2026-11-30 · ★ <1k · MIT</sub>
 - [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) - 生成式 AI 项目、工具和学习资源集合。 <sub>更新 2026-11-20 · ★ 12.9k · CC0-1.0</sub>
 - [Awesome Generative AI Guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) - 按使用、构建、理解和学习路径组织的生成式 AI 指南。 <sub>更新 2026-11-02 · ★ 30.5k · MIT</sub>
 - [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) - AI 课程、书籍、讲座、论文和工具入口。 <sub>更新 2026-08-15 · ★ 16.9k · MIT</sub>
 - [Awesome LLM Papers](https://github.com/guyulongcs/Awesome-LLM-papers) - LLM 论文与主题精读索引。 <sub>更新 2026-09-19 · ★ <1k</sub>
-- [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) - 提示词案例和基础参考。 <sub>更新 2026-12-02 · ★ 179.1k · NOASSERTION</sub>
+- [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) - 提示词案例和基础参考。 <sub>更新 2026-12-03 · ★ 179.2k · NOASSERTION</sub>
 - [Awesome ChatGPT Prompts Zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) - 中文提示词案例集合。 <sub>已失效</sub>
-- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub 官方 Copilot Agents、Instructions、Skills、Hooks 和 Plugins 资源库。 <sub>更新 2026-12-02 · ★ 41.8k · MIT</sub>
+- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub 官方 Copilot Agents、Instructions、Skills、Hooks 和 Plugins 资源库。 <sub>更新 2026-12-04 · ★ 41.8k · MIT</sub>
 
 ### Course collections
 
 带有 `Course` 标识的学习资料合集，包含课程、分课时教程、学习路线和适合入门的系统实践；它们也可以按主题在其他分类中重复出现。
 
-- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Microsoft 提供的 12 课 AI Agent 入门课程。 <sub>更新 2026-12-02 · ★ 81.5k · MIT</sub>
-- [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - 面向 Model Context Protocol 的跨语言入门课程。 <sub>更新 2026-12-02 · ★ 17.8k · MIT</sub>
-- [LLM Course](https://github.com/mlabonne/llm-course) - 通过路线图和 Colab 笔记本学习大语言模型的课程资源。 <sub>更新 2026-02-05 · ★ 85.4k · Apache-2.0</sub>
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - Microsoft 提供的 12 课 AI Agent 入门课程。 <sub>更新 2026-12-03 · ★ 81.7k · MIT</sub>
+- [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - 面向 Model Context Protocol 的跨语言入门课程。 <sub>更新 2026-12-03 · ★ 17.8k · MIT</sub>
+- [LLM Course](https://github.com/mlabonne/llm-course) - 通过路线图和 Colab 笔记本学习大语言模型的课程资源。 <sub>更新 2026-02-05 · ★ 85.5k · Apache-2.0</sub>
 - [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) - Hugging Face 的扩散模型在线课程资料。 <sub>更新 2026-11-17 · ★ 4.4k · Apache-2.0</sub>
 - [Datawhale Self-LLM](https://github.com/datawhalechina/self-llm) - 中文大模型部署、使用和实践课程资料。 <sub>更新 2026-11-17 · ★ 32.9k · Apache-2.0</sub>
 - [动手学大模型应用开发](https://github.com/datawhalechina/llm-universe) - 面向初学者的大模型应用开发教程。 <sub>更新 2026-11-25 · ★ 14.4k</sub>
